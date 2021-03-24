@@ -2,9 +2,11 @@
 
 ## Overview
 
-for Saudi researchers and clinicians
+for Saudi researchers, bioinformaticians, and clinicians
 
-## Analysis
+## Resources
+
+## Analysis platform
 
 ## Workflows
 
