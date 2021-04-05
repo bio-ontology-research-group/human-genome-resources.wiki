@@ -40,6 +40,6 @@ All pending.
   * Link to FASTA: pending
 * Pangenome graph (pending)
 * Population allele frequencies (pending)
-
+* Disease-associated variants in Saudi Arabia: http://pavs.phenomebrowser.net/
 
 ## Contribute
