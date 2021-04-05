@@ -12,9 +12,14 @@ This is a collection of resources and tools for bioinformatics analyses of human
 
 ## Workflows
 
-* Germline:
-  * Single whole exome: https://github.com/bio-ontology-research-group/human-genome-resources/tree/main/call-exome-workflow
-  * Single whole genome: https://github.com/bio-ontology-research-group/human-genome-resources/tree/main/call-wgs-workflow
+### Germline
+* Single whole exome: 
+  * CWL: https://github.com/bio-ontology-research-group/human-genome-resources/tree/main/call-exome-workflow
+  * Validation: http://hgupload.cbrc.kaust.edu.sa/upload/validations
+* Single whole genome: 
+  * CWL: https://github.com/bio-ontology-research-group/human-genome-resources/tree/main/call-wgs-workflow
+  * Validation: http://hgupload.cbrc.kaust.edu.sa/upload/validations
+
   * Trio whole exome:
   * Trio whole genome: 
 * Somatic:
