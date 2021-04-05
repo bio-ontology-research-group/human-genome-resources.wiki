@@ -13,12 +13,13 @@ This is a collection of resources and tools for bioinformatics analyses of human
 ## Workflows
 
 * Germline:
-  * Single whole exome:
-  * Single whole genome:
+  * Single whole exome: https://github.com/bio-ontology-research-group/human-genome-resources/tree/main/call-exome-workflow
+  * Single whole genome: https://github.com/bio-ontology-research-group/human-genome-resources/tree/main/call-wgs-workflow
   * Trio whole exome:
-  * Trio whole genome:
+  * Trio whole genome: 
 * Somatic:
 
 ## Validation
+
 
 ## Contribute
