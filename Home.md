@@ -12,7 +12,7 @@ This is a collection of resources and tools for bioinformatics analyses of human
 
 ## Workflows
 
-These are workflows in the [Common Workflow Language (CWL)](https://www.commonwl.org/).
+These are workflows in the [Common Workflow Language (CWL)](https://www.commonwl.org/). CWL is used to specify workflows independent from how they are executed; the workflows rely on containers and CWL workflows can be executed on different workflow execution platforms.
 
 ### Germline
 * Single whole exome: 
