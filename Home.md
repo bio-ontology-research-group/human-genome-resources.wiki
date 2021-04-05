@@ -4,12 +4,6 @@
 
 This is a collection of resources and tools for bioinformatics analyses of human genomes in the Saudi population. The resources are aimed at Saudi researchers, bioinformaticians, and clinicians who rely on analysis of (human) sequencing data.
 
-## Resources
-
-* Reference genome (pending)
-* Pangenome graph (pending)
-* Population allele frequencies (pending)
-
 ## Workflows
 
 These are workflows in the [Common Workflow Language (CWL)](https://www.commonwl.org/). CWL is used to specify workflows independent from how they are executed; the workflows rely on containers and CWL workflows can be executed on different workflow execution platforms.
@@ -32,5 +26,16 @@ These are workflows in the [Common Workflow Language (CWL)](https://www.commonwl
 ### Somatic
 
 All pending.
+
+## Disease-associated variants
+
+
+
+## Resources
+
+* Reference genome (pending)
+* Pangenome graph (pending)
+* Population allele frequencies (pending)
+
 
 ## Contribute
