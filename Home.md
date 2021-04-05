@@ -33,6 +33,7 @@ All pending.
 
 ## Resources
 
+* [Population structure of Saudi population](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1009210#pgen.1009210.s028)
 * Reference genome (pending)
 * Pangenome graph (pending)
 * Population allele frequencies (pending)
