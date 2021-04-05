@@ -12,6 +12,8 @@ This is a collection of resources and tools for bioinformatics analyses of human
 
 ## Workflows
 
+These are workflows in the [Common Workflow Language (CWL)](https://www.commonwl.org/).
+
 ### Germline
 * Single whole exome: 
   * CWL: https://github.com/bio-ontology-research-group/human-genome-resources/tree/main/call-exome-workflow
@@ -29,7 +31,6 @@ This is a collection of resources and tools for bioinformatics analyses of human
 
 ### Somatic
 
-## Validation
-
+All pending.
 
 ## Contribute
