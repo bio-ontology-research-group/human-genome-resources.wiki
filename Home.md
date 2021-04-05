@@ -20,9 +20,11 @@ This is a collection of resources and tools for bioinformatics analyses of human
   * CWL: https://github.com/bio-ontology-research-group/human-genome-resources/tree/main/call-wgs-workflow
   * Validation: http://hgupload.cbrc.kaust.edu.sa/upload/validations
 
-  * Trio whole exome:
-  * Trio whole genome: 
-* Somatic:
+* Trio whole genome:
+  * CWL: https://github.com/bio-ontology-research-group/human-genome-resources/tree/main/call-wgs-workflow
+  * Validation: http://hgupload.cbrc.kaust.edu.sa/upload/validations
+
+### Somatic
 
 ## Validation
 
