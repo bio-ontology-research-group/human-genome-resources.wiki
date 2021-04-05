@@ -6,9 +6,9 @@ This is a collection of resources and tools for bioinformatics analyses of human
 
 ## Resources
 
-## Analysis platform
-
-
+* Reference genome (pending)
+* Pangenome graph (pending)
+* Population allele frequencies (pending)
 
 ## Workflows
 
