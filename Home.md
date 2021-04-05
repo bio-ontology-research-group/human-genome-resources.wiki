@@ -34,7 +34,10 @@ All pending.
 ## Resources
 
 * [Population structure of Saudi population](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1009210#pgen.1009210.s028)
-* Reference genome (pending)
+
+* Reference genome:
+  * Primary sequencing data from the Qatar reference genome: https://www.ncbi.nlm.nih.gov/Traces/study/?acc=SRP060765%2CSRP061943%2CSRP061463&go=go
+  * Link to FASTA: pending
 * Pangenome graph (pending)
 * Population allele frequencies (pending)
 
