@@ -2,7 +2,7 @@
 
 ## Overview
 
-This is a collection of resources and tools for bioinformatics analyses of human genomes in the Saudi population. The resources are aimed at Saudi researchers, bioinformaticians, and clinicians who rely on analysis of (human) sequencing data.
+This is a collection of resources and tools for bioinformatics analyses of human genomes in the Saudi population. The resources may be useful for Saudi researchers, bioinformaticians, and clinicians who rely on analysis of (human) sequencing data.
 
 ## Workflows
 
@@ -29,7 +29,7 @@ All pending.
 
 ## Disease-associated variants
 
-
+* [Phenotype-associated variants in the Saudi population](http://pavs.phenomebrowser.net/)
 
 ## Resources
 
