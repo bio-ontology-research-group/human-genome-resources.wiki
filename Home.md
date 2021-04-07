@@ -37,7 +37,7 @@ All pending.
 
 * Reference genome:
   * Qatar Genome Project: Primary sequencing data from the Qatar reference genome: https://www.ncbi.nlm.nih.gov/Traces/study/?acc=SRP060765%2CSRP061943%2CSRP061463&go=go
-  * Link to FASTA: ([seems to have disappeared])
+  * Link to FASTA: ([seems to have disappeared]())
 * Pangenome graph (pending)
 * Population allele frequencies (pending)
 * Disease-associated variants in Saudi Arabia: http://pavs.phenomebrowser.net/
